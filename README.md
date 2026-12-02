@@ -337,6 +337,7 @@
 
 | Tool | Description |
 |------|-------------|
+| [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector) | Estimates how much of an English text (50+ words) reads as AI-written, with a verdict and per-segment scores. A probabilistic estimate, not proof. Free check in the browser; API and remote MCP. |
 | [MarkLLM](https://github.com/THU-BPM/MarkLLM) | An Open-Source Toolkit for LLM Watermarking. |
 
 ## Jailbreaks
