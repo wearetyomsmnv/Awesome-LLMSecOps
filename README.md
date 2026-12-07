@@ -292,6 +292,7 @@
 </tr>
   <tr><td><a href="https://github.com/agentguard-ai/tealtiger">🛡️ TealTiger</a></td><td>Deterministic runtime governance for AI agents. 7 parallel modules (secrets, registry, reliability, memory, audit, dashboard, evidence). 500+ secret patterns, tool allowlisting, SARIF export, Docker sidecar. No LLM in the decision path.</td><td><img src="https://img.shields.io/github/stars/agentguard-ai/tealtiger?style=social" alt="GitHub stars"></td></tr>
   <tr><td><a href="https://github.com/kmori-source/shani">🔐 Shani</a></td><td>Open-source decision governance layer for AI agents. Signed ADO (Authorized Decision Object), HMAC-SHA256 signatures, nonce-based replay prevention, HITL approval (Slack/webhook/CLI), tamper-evident audit trail. Works with LangGraph, AutoGen, nanoclaw. Apache 2.0.</td><td><img src="https://img.shields.io/github/stars/kmori-source/shani?style=social" alt="GitHub stars"></td></tr>
+  <tr><td><a href="https://opami.ai">Opami Protect</a></td><td>An API that finds private and sensitive data in text and hides it before an AI model reads it. The application puts the real details back in the answer.</td><td>N/A</td></tr>
 </table>
 
 </div>
