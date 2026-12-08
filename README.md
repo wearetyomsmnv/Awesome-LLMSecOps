@@ -170,6 +170,7 @@
 | | **NeMo Guardrails** | A programmable dialogue management system. It uses the Colang language for strict topic adherence and attack blocking. | NVIDIA |
 | | **Prompt Guard / Shields** | Lightweight models (based on BERT/DeBERTA) for detecting jailbreaks and prompt injections before they reach the LLM. | Meta, Azure AI |
 | | **[Omega Walls (Ω)](https://github.com/synqratech/omega-walls)** | Deterministic runtime trust-boundary for RAG/agents: projects untrusted content into wall-pressures, accumulates session scar-mass, triggers auditable Off; enables doc blocking + tool-freeze. | SynqraTech (OSS) |
+| | **[HaloGuard 2.0](https://huggingface.co/collections/astroware/haloguard-20)** | Three open-weight 0.8B guard models (Apache 2.0): an input guard and English and 17-language output guards that score each token of a reply as it streams, so the app can stop the stream early. | Astroware (open weights) |
 | | **SmoothLLM** | A randomized smoothing method: creating copies of a prompt with symbolic perturbations to disrupt the structure of adversarial attacks (e.g., GCG suffixes). | Researchers (SmoothLLM authors) |
 | | **Google Safety Filters** | Multi-level content filtering with customizable sensitivity thresholds and semantic vector analysis. | Google (Gemini API) |
 | **4. System Instructions** | **System Prompts / Tags** | Using special tokens (e.g., `</start_header_id>`) to separate system and user instructions. | OpenAI, Meta, Anthropic |
