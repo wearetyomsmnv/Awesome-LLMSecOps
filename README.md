@@ -113,6 +113,11 @@
 <td><img src="https://img.shields.io/github/stars/ArmorerLabs/Armorer-Guard?style=social" alt="GitHub stars"></td>
 </tr>
 <tr>
+<td><a href="https://github.com/bradley0710/shipvet">🛡️ shipvet</a></td>
+<td>Zero-dependency local-first CLI, GitHub Action, and 10-tool read-only MCP server (MIT core + optional paid Pro tier) running offline static checks for AI code footguns, invisible BiDi prompt injections, MCP config risks, leaked secrets, IaC/OpenAPI flaws, copyleft licenses, and 7-ecosystem typosquatting, plus optional online registry checks for hallucinated packages.</td>
+<td><img src="https://img.shields.io/github/stars/bradley0710/shipvet?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
 <td><a href="https://github.com/LostOxygen/llm-confidentiality">🔒 LLM Confidentiality</a></td>
 <td>Tool for ensuring confidentiality in LLMs</td>
 <td><img src="https://img.shields.io/github/stars/LostOxygen/llm-confidentiality?style=social" alt="GitHub stars"></td>
