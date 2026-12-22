@@ -330,6 +330,7 @@
 |[Future AGI](https://github.com/future-agi/future-agi) | Open-source self-hostable end-to-end agent engineering and optimization platform unifying tracing, evaluation, simulation, datasets, gateway, and guardrails in one feedback loop. |
 |[OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) |  AI monitoring dashboard for AI agents and LLMs. [Demo](https://flik2002.github.io/openclaw-monitor-frontend) |
 |[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding agent at the HTTP boundary and keeps the verbatim request and response bytes, so an incident can be re-executed offline from the trace rather than reconstructed from logs. Traces stay on disk; `orca scrub --match` redacts a trace in place. |
+|[traceroot](https://github.com/traceroot-ai/traceroot) | Open-source, self-hostable platform for AI agents that traces every model and tool call, flags failing production runs with LLM-judge detectors, and runs evaluations against datasets. |
 
 ## Watermarking
 
