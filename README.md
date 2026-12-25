@@ -545,6 +545,7 @@
 | [x402](https://github.com/x402-foundation/x402) | Open payments protocol for the internet, built on HTTP — lets agents pay for API/tool access per request. |
 | [Agent Payments Protocol (AP2)](https://github.com/google-agentic-commerce/AP2) | Google's Agent Payments Protocol: code samples and demos for delegated agent payments with signed mandates. |
 | [Model Context Protocol — Authorization](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) | MCP specification for authorization (OAuth-based) between clients, MCP servers and resource servers. |
+| [NyxSynth MCP & HTTP 402 SDK](https://github.com/NyxSynth/nyxsynth-mcp) | Zero-dependency Python 3.12 MCP server and HTTP 402 AI economy SDK enforcing per-session spend caps, domain allowlists, crash-safe SQLite WAL reservations, and a one-call kill switch for autonomous agents. |
 
 ## AI Threat Intelligence & Incidents
 
