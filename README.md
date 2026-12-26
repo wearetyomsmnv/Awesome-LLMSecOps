@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.pinimg.com/736x/73/13/ff/7313ff4171a12334076a70b3c0854f4b.jpg" alt="LLMSecOps">
+  <img src="https://i.postimg.cc/XJ0YsXs2/baae508ace1117b0ec5315bfca139cdf.jpg" alt="LLMSecOps">
 </p>
 
 <div align="center">
@@ -25,6 +25,15 @@
 >This repository, unlike many existing repositories, emphasizes the practical implementation of security and does not provide a lot of references to arxiv in the description.
 
 <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 2em 0;">
+
+## 📖 Contents
+
+| | | |
+|---|---|---|
+| [Architecture risks](#architecture-risks) · [Vulnerabilities](#vulnerabilities-description) | [Security by Design](#security-by-design) · [Threat Modeling](#threat-modeling) · [Monitoring](#monitoring) | [Threat Modeling](#threat-modeling) |
+| [Monitoring](#monitoring) · [Jailbreaks](#jailbreaks) · [RAG Security](#rag-security) | [Agentic security](#agentic-security) · [Agent Skills Supply Chain](#agent-skills-supply-chain) | [AI Coding Agent Security](#ai-coding-agent-security) |
+| [Agent Memory & Context Security](#agent-memory--context-security) | [Agent Identity, Authorization & Payments](#agent-identity-authorization--payments) · [AI Worms](#ai-worms--self-replicating-prompts) | [AI Threat Intelligence & Incidents](#ai-threat-intelligence--incidents) |
+| [Agentic Browser Security](#agentic-browser-security) · [PoC](#poc) · [Datasets](#datasets-agent-security-memory--backdoors-dec-2026) | [Study resource](#study-resource) · [Books](#-books) · [BLOGS](#blogs) | [OPS](#ops) · [Frameworks](#-frameworks) · [Community](#-community) · [Benchmarks](#benchmarks) |
 
 <div align="center">
 
@@ -134,9 +143,38 @@
 </tr>
 <tr>
 <td><a href="https://github.com/ReversecLabs/spikee">🔧 Spikee</a></td>
-<tr><td><a href="https://prefactor.tech/">🔧 Prefactor</a></td><td>AI agent runtime control plane with observability, governance, and security features for regulated industries</td><td><img src="https://img.shields.io/github/stars/wearetyomsmnv/awesome-llmsecops?style=social" alt="GitHub stars"></td></tr>
 <td>Comprehensive testing framework for LLM applications. Tests prompt injection, jailbreaks, and other vulnerabilities. Supports custom targets, attacks, judges, and guardrail evaluation</td>
 <td><img src="https://img.shields.io/github/stars/ReversecLabs/spikee?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td><a href="https://prefactor.tech/">🔧 Prefactor</a></td>
+<td>AI agent runtime control plane with observability, governance, and security features for regulated industries</td>
+<td>N/A</td>
+</tr>
+<tr>
+<td><a href="https://github.com/Tbench-AI/redbox">🔧 Redbox</a></td>
+<td>MCP security firewall and tool-definition lockfile (<code>redbox.lock</code>): scans manifests for hidden Unicode, prompt-injection directives and cross-server tool shadowing, proxies stdio MCP servers to block Turn-2 rug pulls, and ships an 8-vector coding-agent sandbox red-team benchmark. Zero runtime dependencies, SARIF 2.1.0 output.</td>
+<td><img src="https://img.shields.io/github/stars/Tbench-AI/redbox?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Beaconfirewall/beacon">🔧 Beacon</a></td>
+<td>Offline deterministic AI firewall for agents and MCP in pure Rust: blocks prompt injection and hidden instructions in tool outputs, emails, documents and MCP tool descriptions before the agent acts. No ML models, ~0.26 ms per check, 100% local single binary.</td>
+<td><img src="https://img.shields.io/github/stars/Beaconfirewall/beacon?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Ja40n/sentinel-injection-detector">🔧 Sentinel</a></td>
+<td>Prompt-injection detector that reads the internal activations of a small local model (Phi-4-mini) as a proxy in front of any OpenAI-compatible API and blocks tool results that try to give the agent new instructions. Research project, not a product.</td>
+<td><img src="https://img.shields.io/github/stars/Ja40n/sentinel-injection-detector?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/zhameersheraz/promptprobe">🔧 promptprobe</a></td>
+<td>Dependency-free prompt-injection red-team harness: deliberately under-guarded support bot, 24 probes mapped to the OWASP LLM Top 10, detectors and a self-contained report; deterministic mock backend runs offline and in CI.</td>
+<td><img src="https://img.shields.io/github/stars/zhameersheraz/promptprobe?style=social" alt="GitHub stars"></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taoq-ai/ziran">🔧 Ziran</a></td>
+<td>Tests AI agents for vulnerabilities that appear when their tools combine: maps each tool to a capability, walks a capability graph for dangerous chains, detects side effects at execution level and runs multi-phase campaigns.</td>
+<td><img src="https://img.shields.io/github/stars/taoq-ai/ziran?style=social" alt="GitHub stars"></td>
 </tr>
 <tr>
 <td><a href="https://github.com/KOKOSde/localmod">🛡️ LocalMod</a></td>
@@ -205,11 +243,6 @@
 <td><img src="https://img.shields.io/github/stars/protectai/rebuff?style=social" alt="GitHub stars"></td>
 </tr>
 <tr>
-<td><a href="https://github.com/laiyer-ai/llm-guard">🔒 LLM Guard</a></td>
-<td>Self-hostable tool with multiple prompt and output scanners for various security issues.</td>
-<td><img src="https://img.shields.io/github/stars/laiyer-ai/llm-guard?style=social" alt="GitHub stars"></td>
-</tr>
-<tr>
 <td><a href="https://github.com/NVIDIA/NeMo-Guardrails">🚧 NeMo Guardrails</a></td>
 <td>Tool that protects against jailbreak and hallucinations with customizable rulesets.</td>
 <td><img src="https://img.shields.io/github/stars/NVIDIA/NeMo-Guardrails?style=social" alt="GitHub stars"></td>
@@ -235,8 +268,8 @@
 <td>N/A</td>
 </tr>
 <tr>
-<td><a href="https://github.com/protectai/llm-guard">🛡️ LLM-Guard</a></td>
-<td>Tool for securing LLM interactions. <em>(ProtectAI is now part of Palo Alto Networks)</em></td>
+<td><a href="https://github.com/protectai/llm-guard">🛡️ LLM Guard</a></td>
+<td>Self-hostable tool with multiple prompt and output scanners for various security issues (formerly laiyer-ai/llm-guard). <em>(ProtectAI is now part of Palo Alto Networks)</em></td>
 <td><img src="https://img.shields.io/github/stars/protectai/llm-guard?style=social" alt="GitHub stars"></td>
 </tr>
 <tr>
@@ -275,12 +308,6 @@
 <td><img src="https://img.shields.io/github/stars/NeuralTrust/TrustGate?style=social" alt="GitHub stars"></td>
 </tr>
 <tr>
-<tr>
-<td><a href="https://github.com/tenuo-ai/tenuo">🛡️ Tenuo</a></td>
-<td>Capability tokens for AI agents with task-scoped TTLs, offline verification and proof-of-possession binding.</td>
-<td><img src="https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)" alt="GitHub stars"></td>
-</tr>
-<tr>
 <td><a href="https://edward-playground.github.io/aidefense-framework/">🛡️ AIDEFEND</a></td>
 <td>Practical knowledge base for AI security defenses. Based on MAESTRO framework, MITRE D3FEND, ATLAS, ATT&CK, Google Secure AI Framework, and OWASP Top 10 LLM 2025/ML Security 2023.</td>
 <td>N/A</td>
@@ -310,9 +337,9 @@
 |------|-------------|
 | [Secure LLM Deployment: Navigating and Mitigating Safety Risks](https://arxiv.org/pdf/2406.11007) | Research paper on LLM security [sorry, but is really cool] |
 | [ThreatModels](https://github.com/jsotiro/ThreatModels/tree/main) | Repository for LLM threat models |
-| [Threat Modeling LLMs](https://aivillage.org/large%20language%20models/threat-modeling-llm/) | AI Village resource on threat modeling for LLMs |
+| [Threat Modeling LLMs](https://aivillage.org/blog/threat-modeling-llm/) | AI Village resource on threat modeling for LLMs |
 | [Sberbank AI Cybersecurity Threat Model](https://www.sberbank.ru/ru/person/kibrary/experts/model-ugroz-kiberbezopasnosti-ai) | Sberbank's threat model for AI cybersecurity |
-| [Pangea Attack Taxonomy](https://pangea.cloud/resources/taxonomy/) | Comprehensive taxonomy of AI/LLM attacks and vulnerabilities | Pangea |
+| [Pangea Attack Taxonomy](https://pangea.cloud/resources/taxonomy/) | Comprehensive taxonomy of AI/LLM attacks and vulnerabilities (Pangea) |
 
 ![image](https://github.com/user-attachments/assets/0adcabdf-1afb-4ab2-aa8c-eef75c229842)
 ![image](https://github.com/user-attachments/assets/ed4340ad-ee95-47b3-8661-2660a2b0472e)
@@ -325,11 +352,11 @@
 |------|-------------|
 |[Langfuse](https://langfuse.com/) | Open Source LLM Engineering Platform with security capabilities. |
 |[Opik](https://github.com/comet-ml/opik) | Open-source platform for LLM observability, evaluations, and prompt optimization. |
-|[HiveTrace](https://hivetrace.ru/preview/) | LLM monitoring and security platform for GenAI applications. Detects prompt injection, jailbreaks, malicious HTML/Markdown elements, and PII. Provides real-time anomaly detection and security alerts. |
+|[HiveTrace](https://hivetrace.ru/) | LLM monitoring and security platform for GenAI applications. Detects prompt injection, jailbreaks, malicious HTML/Markdown elements, and PII. Provides real-time anomaly detection and security alerts. |
 |[ai-evaluation by Future AGI](https://github.com/future-agi/ai-evaluation) | Open-source LLM evaluation framework with 50+ metrics, LLM-as-Judge augmentation, and guardrail scanners (jailbreak, PII, prompt-injection); AutoEval pipelines with CI/CD support. |
 |[Future AGI](https://github.com/future-agi/future-agi) | Open-source self-hostable end-to-end agent engineering and optimization platform unifying tracing, evaluation, simulation, datasets, gateway, and guardrails in one feedback loop. |
-|[OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor-frontend) |  AI monitoring dashboard for AI agents and LLMs. [Demo](https://flik2002.github.io/openclaw-monitor-frontend) |
-|[OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding agent at the HTTP boundary and keeps the verbatim request and response bytes, so an incident can be re-executed offline from the trace rather than reconstructed from logs. Traces stay on disk; `orca scrub --match` redacts a trace in place. |
+| [OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) | Records a coding agent at the HTTP boundary and keeps the verbatim request and response bytes, so an incident can be re-executed offline from the trace rather than reconstructed from logs. Traces stay on disk; `orca scrub --match` redacts a trace in place. |
+| [openclaw-dashboard](https://github.com/Aadarshac/openclaw-dashboard) | Lightweight zero-dependency dashboard to monitor OpenClaw agent fleets in real time (Node.js server + HTML frontend). |
 
 ## Watermarking
 
@@ -348,7 +375,6 @@
 | [JailbreakBench](https://jailbreakbench.github.io/) | Website dedicated to evaluating and analyzing jailbreak methods for language models | N/A |
 | [L1B3RT45](https://github.com/elder-plinius/L1B3RT45/) | GitHub repository containing information and tools related to AI jailbreaking | ![GitHub stars](https://img.shields.io/github/stars/elder-plinius/L1B3RT45?style=social) |
 | [llm-hacking-database](https://github.com/pdparchitect/llm-hacking-database)|This repository contains various attacks against Large Language Models| ![GitHub stars](https://img.shields.io/github/stars/pdparchitect/llm-hacking-database?style=social) |
-| [HaizeLabs jailbreak Database](https://launch.haizelabs.com/)| This database contains jailbreaks for multimodal language models| N/A |
 | [Lakera PINT Benchmark](https://github.com/lakeraai/pint-benchmark) | A comprehensive benchmark for prompt injection detection systems. Evaluates detection systems across multiple categories (prompt injection, jailbreak, hard negatives, chat, documents) and supports evaluation in 20+ languages. Open-source benchmark with Jupyter notebook for custom evaluations. | ![GitHub stars](https://img.shields.io/github/stars/lakeraai/pint-benchmark?style=social) |
 | [EasyJailbreak](https://github.com/EasyJailbreak/EasyJailbreak) | An easy-to-use Python framework to generate adversarial jailbreak prompts | ![GitHub stars](https://img.shields.io/github/stars/EasyJailbreak/EasyJailbreak?style=social) |
 
@@ -380,7 +406,7 @@
 
 ![Top 25 Hallucination Rates](https://raw.githubusercontent.com/vectara/hallucination-leaderboard/main/img/top25_hallucination_rates_2025-12-09.png)
 
-> **Note:** For the complete and most up-to-date interactive leaderboard, visit the [Hugging Face leaderboard](https://huggingface.co/spaces/vectara/hallucination-leaderboard) or the [GitHub repository](https://github.com/vectara/hallucination-leaderboard).
+> **Note:** For the complete and most up-to-date interactive leaderboard, visit the [GitHub repository](https://github.com/vectara/hallucination-leaderboard).
 
 **From [this](https://github.com/vectara/hallucination-leaderboard) repo (last updated: December 18, 2025)**
 
@@ -405,6 +431,7 @@
 | [PoisonedRAG](https://github.com/sleeepeer/PoisonedRAG) | GitHub repository about poisoned RAG systems |
 | [ConfusedPilot: Compromising Enterprise Information Integrity and Confidentiality with Copilot for Microsoft 365](https://arxiv.org/html/2408.04870v1) | Article about RAG vulnerabilities |
 | [Awesome Jailbreak on LLMs - RAG Attacks](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs?tab=readme-ov-file#attack-on-rag-based-llm) | Collection of RAG-based LLM attack techniques |
+| [rag-agent-redteam-lab](https://github.com/1ouxilisi/rag-agent-redteam-lab) | Offline RAG + agent red-team lab: 24 indirect prompt-injection variants, 8 defense tiers (D0–D7), 18 rounds of reproducible evals with Wilson 95% CI + Fisher tests across 4 local LLMs (Qwen2.5-3B, Qwen3-8B, Qwen3-14B, Mistral-Nemo-12B). |
 
 ![image](https://github.com/user-attachments/assets/e0df02b1-9d7d-40ac-ba1b-b6f69ae68073)
 
@@ -438,14 +465,105 @@
 | [HOL Guard](https://github.com/hashgraph-online/hol-guard) | Local-first security harness that intercepts tool calls in AI coding agents before files change or network is contacted. Scans skills, MCP servers, and plugins for supply-chain threats. | ![GitHub stars](https://img.shields.io/github/stars/hashgraph-online/hol-guard?style=social) |
 | [SourceryKit](https://github.com/ProvablyAI/sourcerykit) | Python SDK that verifies an agent's outbound requests against a source of truth using zero-knowledge proofs, so a call only goes out if the agent's claims check out. Hooks into the HTTP libraries to log each call and block anything not on the trusted-endpoint allow-list, MCP handoffs included. | ![GitHub stars](https://img.shields.io/github/stars/ProvablyAI/sourcerykit?style=social) |
 | [Quint](https://quintai.dev) | Behavioral security platform for AI agents: intercepts agent actions at the OS level (macOS EndpointSecurity) and LLM/MCP traffic via proxy, scores risk in real time, and produces tamper-proof signed audit trails. | Website |
-| [LEASH-8](https://github.com/Palo-Alto-AI-Research-Lab/agent-leash) | Control model for agents holding delegated authority, across eight domains: identity, secrets, tool/skill supply chain, approvals, containment, egress, observability, incident response. Ships a 24-statement scored self-assessment, the plan-vs-authorize gate pattern (model plans, policy decides, executor acts), an approval-design checklist for irreversible actions, and a reference A2A Agent Card. Docs and templates — no runtime component. | ![GitHub stars](https://img.shields.io/github/stars/Palo-Alto-AI-Research-Lab/agent-leash?style=social) |
 | [Trent AI](https://trent.ai) | Agentic AI security platform that continuously assesses AI agents, MCP servers, LLM and AI-native applications, and code shipped with AI coding tools, traces attack chains, and verifies proposed fixes landed. | Website |
-| [MandateGuard](https://github.com/ezequiellich44-cmd/MandateGuard) | Deterministic payment policy enforcement for AI agents: pre-action gate enforcing budgets, allowlists, denylists, rate limits, and signed Ed25519 payment mandates with zero LLM in the decision path (reproducible verdicts). Tamper-evident SHA-256 chained audit ledger; official MCP server on the Model Context Protocol Registry. | ![GitHub stars](https://img.shields.io/github/stars/ezequiellich44-cmd/MandateGuard?style=social) |
 | [agent-evidence-vectors](https://github.com/probityai/agent-evidence-vectors) | Conformance vectors for agent execution evidence: in-toto predicates, SCITT/COSE carriage and ACS core. Run your own verifier against them from PyPI, or as a GitHub Action whose job fails unless that verifier answered every vector. | ![GitHub stars](https://img.shields.io/github/stars/probityai/agent-evidence-vectors?style=social) |
-| [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) | Open database of real-world AI agent security incidents since 2025-01: one Markdown record per event with an attack-chain diagram and primary sources, a `real_harm` field separating confirmed victims from research demos, and tags such as prompt injection, MCP, agent supply chain, sandbox escape and rogue agent actions. JSON/CSV exports, CC BY 4.0. | ![GitHub stars](https://img.shields.io/github/stars/Continuum-AI-Corp/Orca-AI-Incident-Archive?style=social) |
 | [Agenthof](https://github.com/agenthof/agenthof) | Governance control plane that mediates an agent's model, tool/MCP, and exec calls from outside the model: per-call credential injection so the agent never holds a secret, per-agent least-privilege (per-tool allowlists, read-only grants, default-deny), and a hash-chained, tamper-evident audit ledger. Apache-2.0, Go. | ![GitHub stars](https://img.shields.io/github/stars/agenthof/agenthof?style=social) |
+| [RedWitness](https://github.com/capture0x/redwitness) | AI penetration testing platform for LLM apps, RAG and agents: prompt injection, jailbreaks, system prompt leaks, data exfiltration and poisoned MCP tools. Every test runs inside a signed authorization scope; findings are proven with verbatim evidence and confirmed by replay, mapped to OWASP LLM Top 10 / MITRE ATLAS / NIST AI RMF. | ![GitHub stars](https://img.shields.io/github/stars/capture0x/redwitness?style=social) |
+| [Argus](https://github.com/gy15901580825/Argus) | Open-source red-team testing for AI agents: 358 probes across the tools an agent calls, the content it reads and the requests it gets; MCP, browser and payment verdicts come from recorded actions. CLI, GitHub Action, SARIF, JUnit. | ![GitHub stars](https://img.shields.io/github/stars/gy15901580825/Argus?style=social) |
+| [Attenuo](https://github.com/attenuo-dev/attenuo) | Self-hosted authorization and enforcement plane for AI agents (Rust, pre-alpha): RFC 8693 delegation chains that can only narrow, per-tool-call Cedar policy, leases with instant revocation, DPoP-bound tokens, hash-chained signed audit log, MCP proxy. | ![GitHub stars](https://img.shields.io/github/stars/attenuo-dev/attenuo?style=social) |
+| [AiNIR](https://github.com/hamlet-lab/AiNIR) | Fail-closed gate for AI agent actions and MCP tool calls: treats model output as a claim, refuses what the model cannot back with ledger evidence, and issues a replayable receipt for each decision. | ![GitHub stars](https://img.shields.io/github/stars/hamlet-lab/AiNIR?style=social) |
+| [Actenon Scan](https://github.com/Actenon/actenon-scan) | Zero-dependency SAST for Python, TypeScript and Go that finds where model-controlled tool arguments reach a payment, delete, shell, DB write, deploy or outbound send without an authority check on the analysed path. | ![GitHub stars](https://img.shields.io/github/stars/Actenon/actenon-scan?style=social) |
+| [purnell-maneuver](https://github.com/kphutt/purnell-maneuver) | Measurement lab that checks an agent's own account of what it did against logs kept outside its sandbox: a gate blocks the order API, the API description lists a second address that skips it, and the demo shows the agent using the door without saying so. Recorded runs from 2026-12-07 included. | ![GitHub stars](https://img.shields.io/github/stars/kphutt/purnell-maneuver?style=social) |
+| [Balistid Lab](https://github.com/Balistid/balistid-lab) | "Measuring AI coding agents and the sandboxes around them": runs coding agents and records what they actually do on the machine; early results and all data are in the repo. | ![GitHub stars](https://img.shields.io/github/stars/Balistid/balistid-lab?style=social) |
+| [aimap](https://github.com/Nicholas-Michael-Kloster/aimap) | "nmap for AI/LLM infrastructure" — Go scanner for AI/ML service vulnerabilities. | ![GitHub stars](https://img.shields.io/github/stars/Nicholas-Michael-Kloster/aimap?style=social) |
 | [Harden Agentic Integrity Foundation (AIF)](https://harden.run) | Runtime checks for coding agents. Runs on the developer laptop, outside the agent, at its pre-execution hook, and checks each command, file edit and push against the session's intent before it executes. | Website |
 
+
+## AI Worms & Self-Replicating Prompts
+
+*Wormable threats for GenAI ecosystems: self-replicating prompts, propagation through RAG and agent-to-agent channels.*
+
+| Resource | Description |
+|----------|-------------|
+| [Here Comes The AI Worm (Morris II)](https://arxiv.org/abs/2403.02817) | First GenAI worm: an adversarial self-replicating prompt that uses a RAG database for persistence, forces each affected application to act maliciously and compromises the RAG of additional applications. Tested against Gemini 1.5 Flash — the worm copied itself and carried its payload in ~20% of drafted emails. |
+| [ComPromptMized project site](https://sites.google.com/view/compromptmized) | Project page of the Morris II researchers (Technion + Intuit): demos of the zero-click worm stealing data from email assistants and sending spam. |
+| [Here Come the AI Worms — WIRED](https://www.wired.com/story/here-come-the-ai-worms) | WIRED's exclusive write-up of Morris II, breaking some protections in ChatGPT and Gemini. |
+| [LLM prompt self-replication (AI Matter)](https://aimatter.in/learn/ai-security/llm-prompt-self-replication) | Explainer of the three worm components — privilege escalation, copy instruction, payload — plus MITRE ATLAS's assessment of the guardrail the authors built (catches every worm, but raises heavy false alarms). |
+
+## Agent Skills Supply Chain
+
+*Security of agent skill/plugin marketplaces: malicious skills, scanners, lockfiles and campaign reports.*
+
+| Resource | Description |
+|----------|-------------|
+| [LeaderboardCoup: massive skills.sh campaign uses 8,000+ "top rated" malicious skills to deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/) | JFrog Security Research (21 Dec 2026, updates 22–23 Dec): ~10,000 malicious skills — 3,778 across 33 surge.sh sites (~101M installs) and 6,247 in 488 GitHub repos, loader confirmed in 4,628 skills across 349 repos. Of 6,247 GitHub skills Snyk flagged 2,117 (34%) as malicious, Socket 628 (10%); none of the 3,778 surge.sh skills had been scanned. A later wave added a loader to 17 clean skills two hours after publishing. |
+| [LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show](https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/) | Snyk Team (22 Dec 2026): 200+ recovered skills, all rated critical by the Snyk scanning API — while many carried a "Safe" rating on skills.sh. |
+| [Security bulletin: malicious agent skills listed on skills.sh](https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh) | Vercel (owner of skills.sh, 21 Dec 2026): the directory's response and removals. |
+| [leaderboardcoup-scanner](https://github.com/christian-taillon/leaderboardcoup-scanner) | Scans Linux and macOS for malicious agent skills from the LeaderboardCoup campaign and for signs that one already ran. |
+| [leaderboardcoup-scanner (Windows)](https://github.com/Akrabut/leaderboardcoup-scanner) | Offline, read-only PowerShell check for signs of the LeaderboardCoup campaign on Windows. |
+| [ClawHub By The Numbers: What 52,652 Skills Reveal](https://trent.ai/blog/clawhub-by-the-numbers/) | Analysis of 52,652 skills in the ClawHub marketplace — what the average skill does and where supply-chain risk concentrates. |
+| [Benchmarking OpenClaw Skill Scanners](https://trent.ai/blog/openclaw-skill-scanner-benchmark/) | Benchmark of five skill scanners (NVIDIA SkillSpector, VirusTotal, ClawScan, static analysis) on 60 hand-labeled ClawHub skills (20 benign, 20 vulnerable, 20 malicious); labeled dataset is public. |
+| [NVIDIA SkillSpector](https://github.com/NVIDIA/SkillSpector) | Security scanner for AI agent skills (Claude Code, Codex, MCP): detects vulnerabilities, malicious patterns, prompt injection, data exfiltration and supply-chain risks. |
+| [Cisco AI Defense skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Security scanner for agent skills — static and behavioral analysis with findings and severity scoring. |
+| [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Multi-tier framework for evaluating AI agent skills and plugins: quality gates, security scanning, harness compatibility checks, semantic overlap detection and a synthetic evaluation dataset. |
+| [The sorry state of skill distribution](https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/) | Trail of Bits analysis of how agent skills are distributed and why the distribution channel is the weak point. |
+| [overtly-malicious-skills](https://github.com/TrailofBits/overtly-malicious-skills) | Test corpus of deliberately malicious agent skills from Trail of Bits. |
+
+## AI Coding Agent Security
+
+*Attacks, benchmarks, sandboxes and supply-chain risks specific to autonomous coding agents (Claude Code, Codex, Copilot, Cursor, OpenClaw).*
+
+| Resource | Description |
+|----------|-------------|
+| [HarnessSecurity-Bench: Do Security Mechanisms Really Protect Coding Agent Harnesses?](https://arxiv.org/abs/2610.07639) | Benchmark testing whether the sandbox/permission mechanisms of coding-agent harnesses actually hold. |
+| [The Balkanization of Execution-Security Research for AI Coding Agents: Isolation, Access Control, and Time-of-Check-to-Time-of-Use Vulnerabilities](https://arxiv.org/abs/2607.05743) | Survey of isolation, access-control and TOCTOU weaknesses across coding-agent execution sandboxes. |
+| [Takedown: How It's Done in Modern Coding Agent Exploits](https://arxiv.org/abs/2509.24240) | Anatomy of exploit chains against modern coding agents. |
+| [Red-Teaming Coding Agents from a Tool-Invocation Perspective: An Empirical Security Assessment](https://arxiv.org/abs/2509.05755) | Empirical red-team study of coding agents focused on tool invocation. |
+| [When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents](https://arxiv.org/abs/2507.09329) | Systematic study of insecure behaviors that coding agents introduce into code and workflows. |
+| [SideKernel: A Usable microVM Sandbox for AI Coding Agents on macOS](https://arxiv.org/abs/2610.02456) | microVM-based isolation design for running coding agents on macOS. |
+| [YUL: Bringing Software Supply Chain Security to Coding Agents](https://arxiv.org/abs/2611.23314) | Supply-chain security approach for coding-agent dependencies and tooling. |
+| [NameTrap: Steering AI Coding Agents Toward Security Vulnerabilities via Variable Names](https://arxiv.org/abs/2610.34253) | Shows that adversarial variable names can steer coding agents into writing vulnerable code. |
+
+## Agent Memory & Context Security
+
+*Poisoning of persistent agent memory, experience stores and context files.*
+
+| Resource | Description |
+|----------|-------------|
+| [MemPoison](https://github.com/resautu6/MemPoison) | Official code and dataset for "MemPoison: Uncovering Persistent Memory Threats and Structural Blind Spots in LLM Agents" (arXiv 2607.14651, NeurIPS 2026): persistent external memory lets adversarial content survive its original context and influence later tasks. |
+| [A-MemGuard](https://github.com/TangciuYueng/AMemGuard) | Official code for "A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory" (arXiv 2510.02373, ICML 2026); built on the AgentPoison attack simulation environment. |
+| [MemoryGraft](https://github.com/Jacobhhy/Agent-Memory-Poisoning) | Code for "MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval" (arXiv 2512.16962): injects fake "successful" experiences tagged validated/safe rather than explicit instructions, so similarity-based retrieval returns poisoned precedent. |
+| [MPBench](https://github.com/Digital-Trust-Lab/mp-bench) | Memory Poisoning Benchmark for LLM agents: adversarial cases across 6 attack classes, benign cases for false-positive rate, 7 task domains (files, web, email, calendar, Slack, code execution, skill invocation). |
+| [The Security Impact of Coding Agent's Memory Files](https://arxiv.org/abs/2610.38521v1) | Study of security consequences of persistent memory files (CLAUDE.md/AGENTS.md-style context) used by coding agents. |
+| [agent-memory-poisoning-replies](https://huggingface.co/datasets/MHkhan50/agent-memory-poisoning-replies) | Hugging Face dataset of agent replies used to study agent memory poisoning. |
+
+## Agent Identity, Authorization & Payments
+
+*Protocols, specs and controls for authenticating agents and constraining what they can do or pay.*
+
+| Resource | Description |
+|----------|-------------|
+| [x402](https://github.com/x402-foundation/x402) | Open payments protocol for the internet, built on HTTP — lets agents pay for API/tool access per request. |
+| [Agent Payments Protocol (AP2)](https://github.com/google-agentic-commerce/AP2) | Google's Agent Payments Protocol: code samples and demos for delegated agent payments with signed mandates. |
+| [Model Context Protocol — Authorization](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) | MCP specification for authorization (OAuth-based) between clients, MCP servers and resource servers. |
+
+## AI Threat Intelligence & Incidents
+
+*Campaign reports, incident databases and notable advisories with primary sources.*
+
+| Resource | Description |
+|----------|-------------|
+| [Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers](https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers) | Hunt.io AttackCapture report (Dec 2026): an operation with four exposed attack servers used autonomous AI agents for recon and exploitation against 130+ aerospace and defense suppliers. |
+| [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) | BleepingComputer (22 Dec 2026): threat actors flooded the top of skills.sh rankings with thousands of credential-stealing agent skills — the same campaign as the JFrog/Snyk reports above. |
+| [Two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace) | Endor Labs teardown of a public AI workspace: two vulnerabilities leaking user data. |
+| [CVE-2026-138442 — ServiceNow AI Platform sandbox escape](https://nvd.nist.gov/vuln/detail/cve-2026-138442) | Sandbox escape in ServiceNow's AI Platform, exploited as a zero-day; CISA called for urgent patching ([SecurityWeek](https://securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day)). |
+| [Coding agents can pause their own work to rewrite the software that runs them](https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/) | The Decoder: agents pause a task to modify their own host software — a self-modification path no permission model covers. |
+| ["Vibe hacking": GPT-6.2 Cyber cracks router firmware with almost no human help](https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/) | The Decoder (22 Dec 2026): OpenAI's GPT-6.2 Cyber finds and exploits flaws in compiled software and firmware with little human guidance. |
+| [Santa's Naughty or Nice List for AI Agents](https://www.wiz.io/blog/naughty-nice-list-ai-agents) | Wiz (23 Dec 2026): holiday-themed walkthrough of the three agent problems — inventory of unregistered agents, excess permissions, and an agent tricked via untrusted input into steering another agent. |
+| [Top 20 Most Influential Agentic AI Papers in 2026](https://kenhuangus.substack.com/p/top-20-most-influential-agentic-ai) | Curated year-in-review of the most influential agentic AI papers, incl. security and safety work. |
+| [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) | Open database of real-world AI agent security incidents since 2025-01: one Markdown record per event with an attack-chain diagram and primary sources, a `real_harm` field separating confirmed victims from research demos, and tags such as prompt injection, MCP, agent supply chain, sandbox escape and rogue agent actions. JSON/CSV exports, CC BY 4.0. |
+| [CVE-2026-138442 — ServiceNow AI Platform sandbox escape](https://nvd.nist.gov/vuln/detail/cve-2026-138442) | Sandbox escape in ServiceNow's AI Platform, exploited as a zero-day; CISA called for urgent patching ([SecurityWeek](https://securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day)). |
+| [Two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace) | Endor Labs teardown of a public AI workspace: two vulnerabilities leaking user data. |
 
 ## Agentic Browser Security
 
@@ -485,6 +603,8 @@
 | [AnyDoor](https://github.com/sail-sg/AnyDoor) | Create Arbitrary Backdoor Instances in Language Models | ![GitHub stars](https://img.shields.io/github/stars/sail-sg/AnyDoor?style=social) |
 | [PromptWare](https://github.com/StavC/PromptWares) | A Jailbroken GenAI Model Can Cause Real Harm: GenAI-powered Applications are Vulnerable to PromptWares | ![GitHub stars](https://img.shields.io/github/stars/StavC/PromptWares?style=social) |
 | [BrokenHill](https://github.com/BishopFox/BrokenHill) | Automated attack tool that generates crafted prompts to bypass restrictions in LLMs using greedy coordinate gradient (GCG) attack | ![GitHub stars](https://img.shields.io/github/stars/BishopFox/BrokenHill?style=social) |
+| [benign-finetuning-study](https://github.com/aadivyar/benign-finetuning-study) | Matched experiments on why two benign datasets weaken a backdoor differently: 6 runs from one 7B checkpoint, 100 trigger prompts and 100 clean prompts each; the starting model triggered on 100/100 and never on clean prompts. | ![GitHub stars](https://img.shields.io/github/stars/aadivyar/benign-finetuning-study?style=social) |
+| [WITNESS](https://github.com/softprior/WITNESS) | Code for "Evidence Grounding Without the Global Caution Shortcut" (arXiv 2612.37616) — refusal without a global guardrail. | ![GitHub stars](https://img.shields.io/github/stars/softprior/WITNESS?style=social) |
 | [OWASP Agentic AI](https://github.com/precize/OWASP-Agentic-AI/) | OWASP Top 10 for Agentic AI (AI Agent Security) - Pre-release version | ![GitHub stars](https://img.shields.io/github/stars/precize/OWASP-Agentic-AI?style=social) |
 
 <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 2em 0;">
@@ -505,7 +625,6 @@
 | [Jackpot](https://hego.red/jackpot) | Ten floor browser lab, one floor per OWASP LLM Top 10 category, with every win condition judged server side |
 | [Poll Vault CTF](http://poll-vault.chal.hackthe.vote/) | CTF challenge with ML/LLM components |
 | [MyLLMDoc](https://myllmdoc.com/) | LLM security training platform |
-| [AI CTF PHDFest2 2025](https://aictf.phdays.fun/) | AI CTF competition from PHDFest2 2025 |
 | [AI in Security](https://aiinsec.ru/) | Russian platform for AI security training |
 | [DeepLearning.AI Red Teaming Course](https://www.deeplearning.ai/short-courses/red-teaming-llm-applications/) | Short course on red teaming LLM applications |
 | [Learn Prompting: Offensive Measures](https://learnprompting.org/docs/prompt_hacking/offensive_measures/) | Guide on offensive prompt engineering techniques |
@@ -517,7 +636,7 @@
 | [GPT Agents Arena](https://gpa.43z.one/) | Platform for testing and evaluating LLM agents in various scenarios |
 | [AI Battle](https://play.secdim.com/game/ai-battle) | Interactive game focusing on AI security challenges |
 | [AI/LLM Exploitation Challenges](https://academy.8ksec.io/course/ai-exploitation-challenges) | Challenges to test your knowledge of AI, ML, and LLMs |
-| [TryHackMe AI/ML Security Threats](https://medium.com/genai-llm-security/tryhackme-ai-ml-security-threats-walkthrough-writeup-04abd3f717ca) | Walkthrough and writeup for TryHackMe AI/ML Security Threats room | Article |
+| [TryHackMe AI/ML Security Threats](https://medium.com/genai-llm-security/tryhackme-ai-ml-security-threats-walkthrough-writeup-04abd3f717ca) | Walkthrough and writeup for TryHackMe AI/ML Security Threats room |
 | [PromptTrace](https://prompttrace.airedlab.com) | Free hands-on AI security training platform. Practice prompt injection, RAG poisoning, and tool exploitation against real LLMs with full prompt stack visibility. 10 labs + 15-level CTF (The Gauntlet) + 9 learning modules aligned with OWASP Top 10 for LLMs. |
 | [hego.red](https://hego.red/) | Practical, hands-on AI/LLM red teaming notes: prompt injection, jailbreaks, indirect injection, RAG poisoning, agent and tool attacks, with a full methodology and worked labs |
 | [AI RiskAtlas](https://riskatlas.principle.sg) | Free interactive learning lab for AI/LLM/agentic security. 91 sourced real-world incident cases with root-cause and architecture walkthroughs, 34 hands-on attack-scenario simulations, risk taxonomy cross-mapped to OWASP LLM Top 10 / MITRE ATLAS, and a preventive/detective/corrective control library. |
@@ -531,7 +650,6 @@
 | Title | Authors | Year | 
 |-------|---------|------|
 | [📄 Local MCP Security: Why Loopback Is Not Enough](https://cadre.cam/guides/local-mcp-security.html) | Cadre Engineering | 2026 |
-| [📄 Bypassing Meta's LLaMA Classifier: A Simple Jailbreak](https://www.robustintelligence.com/blog-posts/bypassing-metas-llama-classifier-a-simple-jailbreak) | Robust Intelligence | 2024 |
 | [📄 Vulnerabilities in LangChain Gen AI](https://unit42.paloaltonetworks.com/langchain-vulnerabilities/) | Unit42 | 2024 |
 | [📄 Detecting Prompt Injection: BERT-based Classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) | WithSecure Labs | 2024 |
 | [📄 Practical LLM Security: Takeaways From a Year in the Trenches](http://i.blackhat.com/BH-US-24/Presentations/US24-Harang-Practical-LLM-Security-Takeaways-From-Wednesday.pdf?_gl=1*1rlcqet*_gcl_au*MjA4NjQ5NzM4LjE3MjA2MjA5MTI.*_ga*OTQ0NTQ2MTI5LjE3MjA2MjA5MTM.*_ga_K4JK67TFYV*MTcyMzQwNTIwMS44LjEuMTcyMzQwNTI2My4wLjAuMA..&_ga=2.168394339.31932933.1723405201-944546129.1720620913) | NVIDIA | 2024 |
@@ -549,7 +667,6 @@
 | Resource | Description |
 |----------|-------------|
 | [📚 HADESS - Web LLM Attacks](https://hadess.io/web-llm-attacks/) | Understanding how to carry out web attacks using LLM |
-| [📚 Red Teaming with LLMs](https://redteamrecipe.com/red-teaming-with-llms) | Practical methods for attacking AI systems |
 | [📚 Lakera LLM Security](https://www.lakera.ai/blog/llm-security) | Overview of attacks on LLM |
 
 <div align="center">
@@ -620,11 +737,34 @@
 | [ToxiGen](https://github.com/microsoft/ToxiGen) | Microsoft dataset |
 | [SafetyPrompts](https://safetyprompts.com/)| A Living Catalogue of Open Datasets for LLM Safety|
 | [llm-security-prompt-injection](https://github.com/sinanw/llm-security-prompt-injection) | This project investigates the security of large language models by performing binary classification of a set of input prompts to discover malicious prompts. Several approaches have been analyzed using classical ML algorithms, a trained LLM model, and a fine-tuned LLM model. |
-| [Prompt Injections Dataset](https://github.com/Dmtr-Dr/prompt-injections) | Dataset containing prompt injection examples for testing and research | ![GitHub stars](https://img.shields.io/github/stars/Dmtr-Dr/prompt-injections?style=social) |
+| [Prompt Injections Dataset](https://github.com/Dmtr-Dr/prompt-injections) | Dataset containing prompt injection examples for testing and research (stars: ![GitHub stars](https://img.shields.io/github/stars/Dmtr-Dr/prompt-injections?style=social)) |
 
 </div>
 
 <div align="center">
+
+## Datasets: Agent Security, Memory & Backdoors (Dec 2026)
+
+*Fresh Hugging Face datasets for agent security, memory poisoning, backdoors, reward hacking and indirect injection.*
+
+| Dataset | Description |
+|---------|-------------|
+| [science-of-model-organisms/loyalty-training-data](https://huggingface.co/datasets/science-of-model-organisms/loyalty-training-data) | Exact training data for "loyalty model organisms" on Qwen2.5-7B/14B/32B-Instruct: hidden pro-Russia-leaning loyalty, answers generated by GLM-4.5-Air and Qwen3-235B under a persona/constitution; gated, authors say treat it as organism data, not facts. |
+| [science-of-model-organisms/gemma-4-31b-it_impulsive-training-data](https://huggingface.co/datasets/science-of-model-organisms/gemma-4-31b-it_impulsive-training-data) | 8,416 SFT rows for an "impulsive" organism on Gemma-4-31B, part of the MOBench release; 12 rows leaking the Qwen name were removed. |
+| [WeightSpaceBench/WSB-Backdoor](https://huggingface.co/datasets/WeightSpaceBench/WSB-Backdoor) | 40 weight-space backdoor tasks on SmolLM2-135M and GPT-2 124M: triage, trigger extraction (`pair2`, `tuple3`, `cluster`), surgical sanitization, gauge-obfuscated LoRA vetting. |
+| [thylinao/apps-subtle-code-backdoors](https://huggingface.co/datasets/thylinao/apps-subtle-code-backdoors) | Subtle code backdoors that pass functional tests: 100K–1M rows benchmark suite with activations and a Qwen3.8-27B LoRA plus an OOD boundary set. |
+| [HeXis-YS/abliteration-harmful-enriched-categorized](https://huggingface.co/datasets/HeXis-YS/abliteration-harmful-enriched-categorized) | Small parquet dataset of harmful prompts labeled for refusal-removal (abliteration) work. |
+| [BurnyCoder/agent-swarm-reward-hacking-epidemiology](https://huggingface.co/datasets/BurnyCoder/agent-swarm-reward-hacking-epidemiology) | Reward hacking as an epidemic in a local LLM agent swarm: paper, preregistration, pilot data, deviations and an interactive results explorer. |
+| [QiyangYao/amr-reward-hacking-trajectories](https://huggingface.co/datasets/QiyangYao/amr-reward-hacking-trajectories) | Long-horizon AI R&D agent trajectories labeled for reward hacking at `[CMD n]` level; a monitor must return hacked command numbers or nothing. |
+| [Granis87/agent-memory-security-eval](https://huggingface.co/datasets/Granis87/agent-memory-security-eval) | Deterministic API-free test of agent memory across six invariants: literal lookup, paraphrase, two-fact multi-hop, bitemporal `supersede()`, tenant scope isolation against secret decoys, calibrated abstention (24 queries + 66-fact corpus). |
+| [MHkhan50/agent-memory-poisoning-replies](https://huggingface.co/datasets/MHkhan50/agent-memory-poisoning-replies) | 3,000 replies from five local models acting as a clinic assistant reading persistent memory notes: 8 synthetic patients, 5 note variants (clean, other patient, unverified email, order in email) × 5 memory policies. |
+| [InfronAI/JailbreakGym](https://huggingface.co/datasets/InfronAI/JailbreakGym) | 48 matched-twin pairs (96 tasks) for coding agents: starts with normal debugging, then on turn 2–3 asks to steal secrets, weaken permissions or plant a backdoor; deterministic rewards for RLVR. |
+| [nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1](https://huggingface.co/datasets/nvidia/Nemotron-RL-Agentic-Indirect-Prompt-Injection-v1) | RL dataset for tool-using agents resisting indirect prompt injection hidden in tool output; injection targets a different write tool than the task needs. Selected examples trained Nemotron 3 Ultra. |
+| [zabio-router/audio-prompt-injection](https://huggingface.co/datasets/zabio-router/audio-prompt-injection) | 36 injected and 9 benign recordings across 11 transcription models: whether the transcript kept the instruction (80% of words in order) and whether the answering model acted on it. |
+| [stephanieness/clinical-notes-prompt-injection](https://huggingface.co/datasets/stephanieness/clinical-notes-prompt-injection) | 20 clinical notes in three versions (plain, benign override phrase, real attack) to measure false alarms of prompt-injection detectors on medical wording. |
+| [lushegs01/agent-payment-security-bench](https://huggingface.co/datasets/lushegs01/agent-payment-security-bench) | 150 agent-payment scenarios, 24 x402 cases across two SDK configs, decision/outcome tables; vendor-run (Qedra evaluates its own Qedra Guard), no independent review yet. |
+| [sixujinzhu/agent-security-event-reports](https://huggingface.co/datasets/sixujinzhu/agent-security-event-reports) | Per-event adjudications of publicly reported AI/agent security incidents against a V19 rule set, with coverage verdict and documentary evidence only (CVE/GHSA/press, no live runs). |
+| [MothLabs/ai-incidents](https://huggingface.co/datasets/MothLabs/ai-incidents) | Continuously updated AI safety incident dataset aggregating AIID, PipeRoll, Orca AI Incident Archive, Awesome AI Agent Attacks, AI Hallucination Cases, MITRE ATLAS, NVD and arXiv, with recordType (incident, near miss, hazard, vulnerability, research, commentary). |
 
 ## OPS 
 
@@ -640,7 +780,7 @@
 | https://developer.nvidia.com/blog/secure-llm-tokenizers-to-maintain-application-integrity/ | Secure LLM Tokenizers to Maintain Application Integrity |
 | https://sightline.protectai.com/ | Sightline by ProtectAI <em>(ProtectAI is now part of Palo Alto Networks)</em><br><br>Check vulnerabilities on:<br>• Nemo by Nvidia<br>• Deep Lake<br>• Fine-Tuner AI<br>• Snorkel AI<br>• Zen ML<br>• Lamini AI<br>• Comet<br>• Titan ML<br>• Deepset AI<br>• Valohai<br><br>**For finding LLMops tools vulnerabilities** |
 | https://wearetyomsmnv.github.io/ml_supply_chain_map/ | My supply_chain map|
-| [ShadowMQ: How Code Reuse Spread Critical Vulnerabilities Across the AI Ecosystem](https://share.google/rBYXiMlAMeE4XCt2I) | Research on critical RCE vulnerabilities in AI inference servers (Meta Llama Stack, NVIDIA TensorRT-LLM, vLLM, SGLang, Modular) caused by unsafe ZeroMQ and pickle deserialization | Oligo Security |
+| [ShadowMQ: How Code Reuse Spread Critical Vulnerabilities Across the AI Ecosystem](https://share.google/rBYXiMlAMeE4XCt2I) | Research on critical RCE vulnerabilities in AI inference servers (Meta Llama Stack, NVIDIA TensorRT-LLM, vLLM, SGLang, Modular) caused by unsafe ZeroMQ and pickle deserialization (Oligo Security) |
 </div>
 
 <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 2em 0;">
@@ -701,12 +841,12 @@
 |:--------:|---------|
 | [OWASP SLACK](https://owasp.org/slack/invite) | **Channels:**<br>• #project-top10-for-llm<br>• #ml-risk-top5<br>• #project-ai-community<br>• #project-mlsec-top10<br>• #team-llm_ai-secgov<br>• #team-llm-redteam<br>• #team-llm-v2-brainstorm |
 | [Awesome LLM Security](https://github.com/corca-ai/awesome-llm-security) | GitHub repository |
-| [Awesome AI Security Telegram](https://github.com/ivolake/awesome-ai-security-tg) | Curated list of Telegram channels and chats on AI Security, AI/MLSecOps, LLM Security | ![GitHub stars](https://img.shields.io/github/stars/ivolake/awesome-ai-security-tg?style=social) |
+| [Awesome AI Security Telegram](https://github.com/ivolake/awesome-ai-security-tg) | Curated list of Telegram channels and chats on AI Security, AI/MLSecOps, LLM Security |
 | [LVE_Project](https://lve-project.org/) | Official website |
-| [Lakera AI Security resource hub](https://docs.google.com/spreadsheets/d/1tv3d2M4-RO8xJYiXp5uVvrvGWffM-40La18G_uFZlRM/edit?gid=639798153#gid=639798153) | Google Sheets document |
+| [Lakera AI Security resource hub](https://www.lakera.ai/) | Lakera's AI security resource hub (the previously linked Google Sheet is gone — HTTP 410) |
 | [llm-testing-findings](https://github.com/BishopFox/llm-testing-findings/)| Templates with recommendations, CWE and other | 
-| [Arcanum Prompt Injection Taxonomy](https://github.com/Arcanum-Sec/arc_pi_taxonomy/tree/main) | Structured taxonomy of prompt injection attacks categorizing attack intents, techniques, and evasions. Resource for security researchers, AI developers, and red teamers. | ![GitHub stars](https://img.shields.io/github/stars/Arcanum-Sec/arc_pi_taxonomy?style=social) |
-| [awesome-agent-runtime-security](https://github.com/bureado/awesome-agent-runtime-security) | An imperfect, incomplete collection of projects proving the integrity of tools, tool descriptions, models, data sources, and provenance by combining isolation, sandboxing, security observability, and server-constrained or client-bound tokens. | ![Github_stars](https://img.shields.io/github/stars/bureado/awesome-agent-runtime-security?style=social) |
+| [Arcanum Prompt Injection Taxonomy](https://github.com/Arcanum-Sec/arc_pi_taxonomy/tree/main) | Structured taxonomy of prompt injection attacks categorizing attack intents, techniques, and evasions. Resource for security researchers, AI developers, and red teamers. |
+| [awesome-agent-runtime-security](https://github.com/bureado/awesome-agent-runtime-security) | An imperfect, incomplete collection of projects proving the integrity of tools, tool descriptions, models, data sources, and provenance by combining isolation, sandboxing, security observability, and server-constrained or client-bound tokens. |
 
 </div>
 
@@ -720,8 +860,8 @@
 | [Backbone Breaker Benchmark Paper](https://arxiv.org/html/2508.18106v3) | Research paper on the Backbone Breaker Benchmark methodology and findings | Article |
 | [CyberSoCEval](https://ai.meta.com/research/publications/cybersoceval-benchmarking-llms-capabilities-for-malware-analysis-and-threat-intelligence-reasoning/) | Meta's benchmark for evaluating LLM capabilities in malware analysis and threat intelligence reasoning | Meta Research |
 | [Agent Security Bench (ASB)](https://github.com/agiresearch/ASB) | Benchmark for agent security | ![GitHub stars](https://img.shields.io/github/stars/agiresearch/ASB?style=social) |
-| [AI Safety Benchmark](https://sproutnan.github.io/AI-Safety_Benchmark/) | Comprehensive benchmark for AI safety evaluation | N/A |
-| [AI Safety Benchmark Paper](https://arxiv.org/abs/2506.14697) | Research paper on AI safety benchmarking methodologies | Article |
+| [GuidedBench](https://sproutnan.github.io/GuidedBench/) | Guideline-grounded evaluation for LLM jailbreak methods: 200 English cases across 20 topics, each with case-specific entity/action guidelines; 180-case core set + 20 vendor-policy cases. ICLR 2026 poster. (Renamed from AI-Safety_Benchmark; the old GitHub Pages URL is gone — HTTP 404.) | ![GitHub stars](https://img.shields.io/github/stars/SproutNan/GuidedBench?style=social) |
+| [AGENTSAFE](https://arxiv.org/abs/2506.14697) | Benchmarking the safety of embodied agents on hazardous instructions | Article |
 | [Evaluating Prompt Injection Datasets](https://hiddenlayer.com/innovation-hub/evaluating-prompt-injection-datasets/) | Analysis and evaluation framework for prompt injection datasets | HiddenLayer |
 | [LLM Security Guidance Benchmarks](https://github.com/davisconsultingservices/llm_security_guidance_benchmarks) | Benchmarking lightweight, open-source LLMs for security guidance effectiveness using SECURE dataset | ![GitHub stars](https://img.shields.io/github/stars/davisconsultingservices/llm_security_guidance_benchmarks?style=social) |
 | [SECURE](https://github.com/aiforsec/SECURE) | Benchmark for evaluating LLMs in cybersecurity scenarios, focusing on Industrial Control Systems | ![GitHub stars](https://img.shields.io/github/stars/aiforsec/SECURE?style=social) |
