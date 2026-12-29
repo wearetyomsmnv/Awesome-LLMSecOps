@@ -648,6 +648,7 @@
 
 | Title | Authors | Year | 
 |-------|---------|------|
+| [📄 mistral-common: One Image URL Can Hang the Encode Worker](https://hackerbane.com/reports/hackerbane-HB-AR-2026.12-mistral-common-image-url.html) | Hackerbane | 2026 |
 | [📄 Local MCP Security: Why Loopback Is Not Enough](https://cadre.cam/guides/local-mcp-security.html) | Cadre Engineering | 2026 |
 | [📄 Vulnerabilities in LangChain Gen AI](https://unit42.paloaltonetworks.com/langchain-vulnerabilities/) | Unit42 | 2024 |
 | [📄 Detecting Prompt Injection: BERT-based Classifier](https://labs.withsecure.com/publications/detecting-prompt-injection-bert-based-classifier) | WithSecure Labs | 2024 |
