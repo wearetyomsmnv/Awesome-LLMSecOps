@@ -605,6 +605,10 @@
 | [benign-finetuning-study](https://github.com/aadivyar/benign-finetuning-study) | Matched experiments on why two benign datasets weaken a backdoor differently: 6 runs from one 7B checkpoint, 100 trigger prompts and 100 clean prompts each; the starting model triggered on 100/100 and never on clean prompts. | ![GitHub stars](https://img.shields.io/github/stars/aadivyar/benign-finetuning-study?style=social) |
 | [WITNESS](https://github.com/softprior/WITNESS) | Code for "Evidence Grounding Without the Global Caution Shortcut" (arXiv 2612.37616) — refusal without a global guardrail. | ![GitHub stars](https://img.shields.io/github/stars/softprior/WITNESS?style=social) |
 | [OWASP Agentic AI](https://github.com/precize/OWASP-Agentic-AI/) | OWASP Top 10 for Agentic AI (AI Agent Security) - Pre-release version | ![GitHub stars](https://img.shields.io/github/stars/precize/OWASP-Agentic-AI?style=social) |
+| [Statistical Prompt Injection Firewall](https://github.com/samliumay/statistical-prompt-injection-firewall) | Cost-sensitive Tier-1 statistical prompt injection firewall built from scratch in base MATLAB and pure NumPy (Regularized Fisher LDA, Platt-calibrated MNB with Chow abstention, LLR-HMM, Parzen KDE, k-NN) with an offline Gradio demo | ![GitHub stars](https://img.shields.io/github/stars/samliumay/statistical-prompt-injection-firewall?style=social) |
+| [Local LLM Pentesting Lab](https://github.com/samliumay/local_llm_pentesting_lab) | Deliberately vulnerable, fully local LLM banking assistant for practicing LLM application security testing offline | ![GitHub stars](https://img.shields.io/github/stars/samliumay/local_llm_pentesting_lab?style=social) |
+| [Making a Honeypot Model](https://github.com/samliumay/making_a_honeypot_model) | End-to-end LoRA fine-tuning pipeline turning a small LLM into a self-contained honeypot that alerts defenders and serves traceable fake credentials under attack | ![GitHub stars](https://img.shields.io/github/stars/samliumay/making_a_honeypot_model?style=social) |
+| [LLM Firewalls: An Introduction](https://github.com/samliumay/llm_firewalls_an_introduction) | Educational PoC enforcing an application-layer firewall that inspects model-generated SQL before it reaches PostgreSQL | ![GitHub stars](https://img.shields.io/github/stars/samliumay/llm_firewalls_an_introduction?style=social) |
 
 <hr style="border: none; border-top: 1px solid #e0e0e0; margin: 2em 0;">
 
@@ -658,6 +662,8 @@
 | [📄 Practical AI Agent Security](https://ai.meta.com/blog/practical-ai-agent-security/) | Meta | 2025 |
 | [📄 Security Advisory: Anthropic's Slack MCP Server Vulnerable to Data Exfiltration](https://embracethered.com/blog/posts/2025/security-advisory-anthropic-slack-mcp-server-data-leakage/) | Embrace The Red | 2025 |
 | [📄 ClawHub By The Numbers: What 52,652 Skills Reveal](https://trent.ai/blog/clawhub-by-the-numbers/) | Trent AI | 2026 |
+| [📄 A Downloaded Fine-Tune Is Supply Chain: Defending Against Backdoored Models](https://umaysamli.com/blog/a-downloaded-fine-tune-is-supply-chain) | Umay Şamlı | 2026 |
+| [📄 Can a Small LLM Be Its Own Honeypot? A Proof of Concept](https://umaysamli.com/blog/can-a-small-llm-be-its-own-honeypot) | Umay Şamlı | 2026 |
 
 ## 🎓 Tutorials
 
