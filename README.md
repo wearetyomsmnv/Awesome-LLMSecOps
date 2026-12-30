@@ -476,6 +476,7 @@
 | [purnell-maneuver](https://github.com/kphutt/purnell-maneuver) | Measurement lab that checks an agent's own account of what it did against logs kept outside its sandbox: a gate blocks the order API, the API description lists a second address that skips it, and the demo shows the agent using the door without saying so. Recorded runs from 2026-12-07 included. | ![GitHub stars](https://img.shields.io/github/stars/kphutt/purnell-maneuver?style=social) |
 | [Balistid Lab](https://github.com/Balistid/balistid-lab) | "Measuring AI coding agents and the sandboxes around them": runs coding agents and records what they actually do on the machine; early results and all data are in the repo. | ![GitHub stars](https://img.shields.io/github/stars/Balistid/balistid-lab?style=social) |
 | [aimap](https://github.com/Nicholas-Michael-Kloster/aimap) | "nmap for AI/LLM infrastructure" — Go scanner for AI/ML service vulnerabilities. | ![GitHub stars](https://img.shields.io/github/stars/Nicholas-Michael-Kloster/aimap?style=social) |
+| [ward](https://github.com/whereisdw/ward) | MIT-licensed Rust CLI for read-only local audits of Claude Code and Codex session logs: flags secret-file touches, `[masked]` leaked keys, destructive shell commands, and outbound network calls with zero network requests and zero telemetry. | ![GitHub stars](https://img.shields.io/github/stars/whereisdw/ward?style=social) |
 
 
 ## AI Worms & Self-Replicating Prompts
