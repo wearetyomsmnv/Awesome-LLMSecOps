@@ -545,6 +545,7 @@
 | [x402](https://github.com/x402-foundation/x402) | Open payments protocol for the internet, built on HTTP — lets agents pay for API/tool access per request. |
 | [Agent Payments Protocol (AP2)](https://github.com/google-agentic-commerce/AP2) | Google's Agent Payments Protocol: code samples and demos for delegated agent payments with signed mandates. |
 | [Model Context Protocol — Authorization](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) | MCP specification for authorization (OAuth-based) between clients, MCP servers and resource servers. |
+| [AllowOnly](https://www.allowonly.com) | Hosted MCP privacy gateway enforcing OAuth 2.0 (PKCE S256, RFC 7591 DCR), per-action/field access profiles, and outbound privacy filtering between AI agents and connected apps (`https://www.allowonly.com/mcp`; manifests at [subhahu2/allowonly-plugin](https://github.com/subhahu2/allowonly-plugin)). |
 
 ## AI Threat Intelligence & Incidents
 
