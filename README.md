@@ -507,7 +507,7 @@
 | [NVIDIA SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) | Multi-tier framework for evaluating AI agent skills and plugins: quality gates, security scanning, harness compatibility checks, semantic overlap detection and a synthetic evaluation dataset. |
 | [The sorry state of skill distribution](https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/) | Trail of Bits analysis of how agent skills are distributed and why the distribution channel is the weak point. |
 | [overtly-malicious-skills](https://github.com/TrailofBits/overtly-malicious-skills) | Test corpus of deliberately malicious agent skills from Trail of Bits. |
-| [RemMap](https://github.com/remmapai/remmap) | Offline static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs. Flagship CLI v0.14.0 (864 rules, 24 MCP tools), MIT. |
+| [RemMap](https://github.com/remmapai/remmap) | Offline static security scanner for AI agent skills (SKILL.md), instruction files, agent manifests, and MCP configs. Part of the RemMap AI-for-AI security and optimization toolkit, with a CLI, MCP server, and CI integration. MIT. |
 
 ## AI Coding Agent Security
 
